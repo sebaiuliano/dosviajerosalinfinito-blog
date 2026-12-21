@@ -1,7 +1,7 @@
 ---
 import '../styles/global.css';
 import Stars from '../components/Stars.astro';
-import { MAIN_SITE } from '../lib';
+import { MAIN_SITE, url } from '../lib';
 interface Props { title: string; description: string; image?: string; type?: 'website' | 'article' }
 const { title, description, image, type = 'website' } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
@@ -15,10 +15,10 @@ const ogImage = image ? new URL(image, Astro.site) : undefined;
   <title>{title}</title>
   <meta name="description" content={description} />
   <link rel="canonical" href={canonical} />
-  <link rel="icon" href="/assets/favicon-32.png" sizes="32x32" />
-  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
-  <link rel="alternate" type="application/rss+xml" title="Blog de Dos Viajeros al Infinito" href="/rss.xml" />
-  <link rel="sitemap" href="/sitemap-index.xml" />
+  <link rel="icon" href={url('/assets/favicon-32.png')} sizes="32x32" />
+  <link rel="apple-touch-icon" href={url('/assets/apple-touch-icon.png')} />
+  <link rel="alternate" type="application/rss+xml" title="Blog de Dos Viajeros al Infinito" href={url('/rss.xml')} />
+  <link rel="sitemap" href={url('/sitemap-index.xml')} />
   <meta property="og:type" content={type} />
   <meta property="og:title" content={title} />
   <meta property="og:description" content={description} />
@@ -35,11 +35,11 @@ const ogImage = image ? new URL(image, Astro.site) : undefined;
   <header class="site-header">
     <div class="wrap bar">
       <a class="brand" href={MAIN_SITE}>
-        <img src="/assets/logo.webp" alt="" width="60" height="32" />
+        <img src={url('/assets/logo.webp')} alt="" width="60" height="32" />
         <span>Dos Viajeros al Infinito</span>
       </a>
       <nav aria-label="Principal">
-        <a class="nav-link" href="/">Blog</a>
+        <a class="nav-link" href={url('/')}>Blog</a>
         <a class="nav-link" href={`${MAIN_SITE}/#app`}>La app</a>
         <a class="cta" href={`${MAIN_SITE}/#contacto`}>Quiero la app</a>
       </nav>
@@ -49,8 +49,8 @@ const ogImage = image ? new URL(image, Astro.site) : undefined;
   <footer class="stars">
     <Stars />
     <div class="wrap foot">
-      <a class="brand" href={MAIN_SITE}><img src="/assets/logo.webp" alt="" width="52" height="28" /><span>Dos Viajeros al Infinito</span></a>
-      <p>No estamos afiliados con Walt Disney World ni con Universal Orlando Resort. Las marcas mencionadas son de sus dueños. © {new Date().getFullYear()} Dos Viajeros al Infinito. <a href={`${MAIN_SITE}/privacidad`}>Privacidad</a> · <a href="/rss.xml">RSS</a></p>
+      <a class="brand" href={MAIN_SITE}><img src={url('/assets/logo.webp')} alt="" width="52" height="28" /><span>Dos Viajeros al Infinito</span></a>
+      <p>No estamos afiliados con Walt Disney World ni con Universal Orlando Resort. Las marcas mencionadas son de sus dueños. © {new Date().getFullYear()} Dos Viajeros al Infinito. <a href={`${MAIN_SITE}/privacidad`}>Privacidad</a> · <a href={url('/rss.xml')}>RSS</a></p>
     </div>
   </footer>
 </body>

@@ -1,11 +1,11 @@
 ---
 import { Image } from 'astro:assets';
-import { formatDate, readingMinutes, type Post } from '../lib';
+import { formatDate, readingMinutes, postUrl, type Post } from '../lib';
 interface Props { post: Post; featured?: boolean }
 const { post, featured = false } = Astro.props;
 const d = post.data;
 ---
-<a class:list={['card', { featured }]} href={`/${post.id}/`}>
+<a class:list={['card', { featured }]} href={postUrl(post.id)}>
   <Image src={d.cover} alt={d.coverAlt} widths={featured ? [640, 960, 1280] : [400, 640, 800]} sizes={featured ? '(min-width: 900px) 640px, 100vw' : '(min-width: 900px) 380px, 100vw'} loading={featured ? 'eager' : 'lazy'} />
   <div class="txt">
     {d.tags[0] && <span class="tag">{d.tags[0]}</span>}

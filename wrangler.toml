@@ -1,12 +1,26 @@
 name = "dosviajerosalinfinito-blog"
+main = "worker/index.js"
 compatibility_date = "2026-12-01"
-workers_dev = true
-# Cuando se conecte el dominio, sumar:
-# routes = [{ pattern = "blog.dosviajerosalinfinito.com", custom_domain = true }]
+# El blog vive en dosviajerosalinfinito.com/blog: estos routes tienen prioridad sobre el dominio de la landing
+# (Worker dosviajerosalinfinito-web) solo para /blog. Sin workers.dev para no duplicar el contenido en Google.
+workers_dev = false
+routes = [
+  { pattern = "dosviajerosalinfinito.com/blog*", zone_name = "dosviajerosalinfinito.com" },
+  { pattern = "www.dosviajerosalinfinito.com/blog*", zone_name = "dosviajerosalinfinito.com" },
+]
 
 [build]
 command = "npm run build"
 
 [assets]
+# dist/ contiene blog/ (ver outDir en astro.config.mjs).
 directory = "./dist"
+binding = "ASSETS"
 not_found_handling = "404-page"
+# Solo el login del panel ejecuta el Worker; el resto se sirve directo (gratis e ilimitado).
+run_worker_first = ["/blog/cms-auth/*"]
+
+[vars]
+# Desde dónde se puede usar el login del panel.
+ALLOWED_DOMAINS = "dosviajerosalinfinito.com, www.dosviajerosalinfinito.com, localhost"
+# GITHUB_CLIENT_ID y GITHUB_CLIENT_SECRET van como secretos en Cloudflare (Settings → Variables and Secrets), no acá.

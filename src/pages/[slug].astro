@@ -3,7 +3,7 @@ import { Image } from 'astro:assets';
 import { render } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import PostCard from '../components/PostCard.astro';
-import { publishedPosts, formatDate, readingMinutes, slugTag, MAIN_SITE, type Post } from '../lib';
+import { publishedPosts, formatDate, readingMinutes, slugTag, url, MAIN_SITE, type Post } from '../lib';
 import { getImage } from 'astro:assets';
 
 export async function getStaticPaths() {
@@ -21,8 +21,8 @@ const ld = { '@context': 'https://schema.org', '@type': 'BlogPosting', headline:
   <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />
   <article>
     <header class="head wrap">
-      <a class="back" href="/">← Todos los artículos</a>
-      {d.tags.length > 0 && <div class="tags">{d.tags.map((t) => <a class="chip" href={`/etiquetas/${slugTag(t)}/`}>{t}</a>)}</div>}
+      <a class="back" href={url('/')}>← Todos los artículos</a>
+      {d.tags.length > 0 && <div class="tags">{d.tags.map((t) => <a class="chip" href={url(`/etiquetas/${slugTag(t)}/`)}>{t}</a>)}</div>}
       <h1>{d.title}</h1>
       <p class="lead">{d.description}</p>
       <p class="meta">{d.author} · <time datetime={d.date.toISOString()}>{formatDate(d.date)}</time> · {readingMinutes(post.body)} min de lectura</p>

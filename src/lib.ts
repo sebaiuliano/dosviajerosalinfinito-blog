@@ -19,3 +19,8 @@ export const slugTag = (t: string) =>
   t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
 export const MAIN_SITE = 'https://dosviajerosalinfinito.com';
+
+// Arma una URL del blog respetando la base (/blog): url('/') → '/blog/', url('/x/') → '/blog/x/'.
+const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
+export const url = (path: string) => `${BASE}${path.startsWith('/') ? path : `/${path}`}`;
+export const postUrl = (id: string) => url(`/${id}/`);

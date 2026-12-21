@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import PostCard from '../../components/PostCard.astro';
-import { publishedPosts, slugTag, type Post } from '../../lib';
+import { publishedPosts, slugTag, url, type Post } from '../../lib';
 export async function getStaticPaths() {
   const posts = await publishedPosts();
   const tags = [...new Set(posts.flatMap((p) => p.data.tags))];
@@ -11,7 +11,7 @@ const { name, posts } = Astro.props as { name: string; posts: Post[] };
 ---
 <Base title={`${name} · Blog · Dos Viajeros al Infinito`} description={`Artículos sobre ${name} del blog de Dos Viajeros al Infinito.`}>
   <div class="wrap page">
-    <a class="back" href="/">← Todos los artículos</a>
+    <a class="back" href={url('/')}>← Todos los artículos</a>
     <h1>{name}</h1>
     <div class="grid">{posts.map((p) => <PostCard post={p} />)}</div>
   </div>

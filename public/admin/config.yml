@@ -3,8 +3,8 @@ backend:
   name: github
   repo: sebaiuliano/dosviajerosalinfinito-blog
   branch: main
-  # URL del Worker sveltia-cms-auth (login con GitHub). Se completa al hacer la puesta en marcha (ver README).
-  # base_url: https://sveltia-cms-auth.<cuenta>.workers.dev
+  # Login con GitHub: lo atiende el Worker del blog (worker/index.js) en /blog/cms-auth/.
+  base_url: https://dosviajerosalinfinito.com/blog/cms-auth
   commit_messages:
     create: 'Blog: nuevo artículo «{{slug}}»'
     update: 'Blog: edita «{{slug}}»'
@@ -12,9 +12,9 @@ backend:
     uploadMedia: 'Blog: sube {{path}}'
     deleteMedia: 'Blog: borra {{path}}'
 
-site_url: https://blog.dosviajerosalinfinito.com
-display_url: https://blog.dosviajerosalinfinito.com
-logo_url: /assets/logo.webp
+site_url: https://dosviajerosalinfinito.com/blog/
+display_url: https://dosviajerosalinfinito.com/blog/
+logo_url: /blog/assets/logo.webp
 
 output:
   omit_empty_optional_fields: true
