@@ -27,12 +27,12 @@ En local, el panel puede trabajar sobre la carpeta del repo sin login: en Chrome
 
 1. ✅ **Workers Builds** conectado a este repo: cada push a `main` (también lo que se publica desde el panel) sale online en ~1 minuto.
 2. ✅ **Ruta** `dosviajerosalinfinito.com/blog*` (en `wrangler.toml`).
-3. **App de GitHub para el login.** En GitHub → Settings → Developer settings → OAuth Apps → New OAuth App:
+3. ✅ **App de GitHub para el login.** En GitHub → Settings → Developer settings → OAuth Apps → New OAuth App:
    - Application name: `Blog Dos Viajeros al Infinito`
    - Homepage URL: `https://dosviajerosalinfinito.com/blog/`
    - Authorization callback URL: `https://dosviajerosalinfinito.com/blog/cms-auth/callback`
    
-   Después, «Generate a new client secret». En Cloudflare → Workers → `dosviajerosalinfinito-blog` → Settings → Variables and Secrets, agregar **dos secretos** (tipo Secret, no Text, para que el deploy no los borre): `GITHUB_CLIENT_ID` y `GITHUB_CLIENT_SECRET`.
+   ✅ Hecho. El Client ID está en `wrangler.toml` (`[vars]`, es público). El secret está en Cloudflare → Workers → `dosviajerosalinfinito-blog` → Settings → Runtime variables and secrets, como `GITHUB_CLIENT_SECRET` de tipo Secret (los secretos sobreviven a cada deploy; las variables de texto que no estén en `wrangler.toml`, no).
 4. **Accesos.** Cada persona que carga artículos necesita una cuenta de GitHub con permiso de escritura en este repo (Settings → Collaborators → Add people).
 
 ## Antes de abrir el blog

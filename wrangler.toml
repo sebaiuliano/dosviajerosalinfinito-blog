@@ -23,4 +23,6 @@ run_worker_first = ["/blog/cms-auth/*"]
 [vars]
 # Desde dónde se puede usar el login del panel.
 ALLOWED_DOMAINS = "dosviajerosalinfinito.com, www.dosviajerosalinfinito.com, localhost"
-# GITHUB_CLIENT_ID y GITHUB_CLIENT_SECRET van como secretos en Cloudflare (Settings → Variables and Secrets), no acá.
+# Client ID de la OAuth App de GitHub «Blog Dos Viajeros al Infinito». Es público (viaja en el link de login).
+GITHUB_CLIENT_ID = "Ov23lipw2SeABmD2EfF4"
+# GITHUB_CLIENT_SECRET va como secreto en Cloudflare (Settings → Runtime variables and secrets), nunca acá.
