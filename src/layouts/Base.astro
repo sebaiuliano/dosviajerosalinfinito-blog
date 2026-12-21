@@ -1,0 +1,71 @@
+---
+import '../styles/global.css';
+import Stars from '../components/Stars.astro';
+import { MAIN_SITE } from '../lib';
+interface Props { title: string; description: string; image?: string; type?: 'website' | 'article' }
+const { title, description, image, type = 'website' } = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const ogImage = image ? new URL(image, Astro.site) : undefined;
+---
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  <link rel="canonical" href={canonical} />
+  <link rel="icon" href="/assets/favicon-32.png" sizes="32x32" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+  <link rel="alternate" type="application/rss+xml" title="Blog de Dos Viajeros al Infinito" href="/rss.xml" />
+  <link rel="sitemap" href="/sitemap-index.xml" />
+  <meta property="og:type" content={type} />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:url" content={canonical} />
+  <meta property="og:locale" content="es_AR" />
+  {ogImage && <meta property="og:image" content={ogImage} />}
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+  <slot name="head" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href={MAIN_SITE}>
+        <img src="/assets/logo.webp" alt="" width="60" height="32" />
+        <span>Dos Viajeros al Infinito</span>
+      </a>
+      <nav aria-label="Principal">
+        <a class="nav-link" href="/">Blog</a>
+        <a class="nav-link" href={`${MAIN_SITE}/#app`}>La app</a>
+        <a class="cta" href={`${MAIN_SITE}/#contacto`}>Quiero la app</a>
+      </nav>
+    </div>
+  </header>
+  <main><slot /></main>
+  <footer class="stars">
+    <Stars />
+    <div class="wrap foot">
+      <a class="brand" href={MAIN_SITE}><img src="/assets/logo.webp" alt="" width="52" height="28" /><span>Dos Viajeros al Infinito</span></a>
+      <p>No estamos afiliados con Walt Disney World ni con Universal Orlando Resort. Las marcas mencionadas son de sus dueños. © {new Date().getFullYear()} Dos Viajeros al Infinito. <a href={`${MAIN_SITE}/privacidad`}>Privacidad</a> · <a href="/rss.xml">RSS</a></p>
+    </div>
+  </footer>
+</body>
+</html>
+<style>
+  .site-header{position:sticky;top:0;z-index:50;color:#fff;border-bottom:1px solid rgba(255,255,255,.08);background:rgba(11,16,22,.86);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+  .bar{padding-top:14px;padding-bottom:14px;display:flex;align-items:center;justify-content:space-between;gap:12px 24px}
+  .brand{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:18px;letter-spacing:-.01em}
+  .brand:hover{color:#fff}
+  .site-header .brand img{width:60px;height:32px;object-fit:contain;filter:drop-shadow(0 0 10px rgba(246,163,92,.45))}
+  nav{display:flex;align-items:center;gap:4px 28px;font-size:15px}
+  .nav-link{color:#c9d4dd;text-decoration:none;padding:12px 0}.nav-link:hover{color:#fff}
+  footer{padding:56px 0;color:#c9d4dd}
+  .foot{position:relative;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px;font-size:14px;line-height:1.6}
+  .foot .brand img{width:52px;height:28px;object-fit:contain}
+  .foot p{margin:0;max-width:560px;color:#9aa7b2}.foot a{color:#c9d4dd}
+  @media (max-width:640px){.nav-link{display:none}.brand span{font-size:15px}.site-header .cta{padding:10px 14px;font-size:14px}}
+</style>

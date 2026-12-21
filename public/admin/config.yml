@@ -1,0 +1,52 @@
+# Panel de carga del blog (Sveltia CMS). Cada "Publicar" hace un commit en main y Cloudflare publica el sitio en ~1 minuto.
+backend:
+  name: github
+  repo: sebaiuliano/dosviajerosalinfinito-blog
+  branch: main
+  # URL del Worker sveltia-cms-auth (login con GitHub). Se completa al hacer la puesta en marcha (ver README).
+  # base_url: https://sveltia-cms-auth.<cuenta>.workers.dev
+  commit_messages:
+    create: 'Blog: nuevo artículo «{{slug}}»'
+    update: 'Blog: edita «{{slug}}»'
+    delete: 'Blog: borra «{{slug}}»'
+    uploadMedia: 'Blog: sube {{path}}'
+    deleteMedia: 'Blog: borra {{path}}'
+
+site_url: https://blog.dosviajerosalinfinito.com
+display_url: https://blog.dosviajerosalinfinito.com
+logo_url: /assets/logo.webp
+
+output:
+  omit_empty_optional_fields: true
+
+collections:
+  - name: posts
+    label: Artículos
+    label_singular: Artículo
+    folder: src/content/posts
+    path: '{{slug}}/index'
+    # Las fotos de cada artículo se guardan en su propia carpeta, al lado del texto.
+    media_folder: ''
+    public_folder: ''
+    create: true
+    slug: '{{fields.title}}'
+    sortable_fields: [date, title]
+    summary: '{{title}} · {{date | date("DD/MM/YYYY")}}{{draft | ternary(" · BORRADOR", "")}}'
+    fields:
+      - { name: title, label: Título, widget: string }
+      - name: description
+        label: Resumen
+        hint: 'Una o dos frases. Se ve en la lista, en Google y cuando se comparte por WhatsApp (máximo 180 caracteres).'
+        widget: text
+        pattern: ['^[\s\S]{1,180}$', 'Máximo 180 caracteres']
+      - { name: date, label: Fecha, widget: datetime, time_format: false, date_format: 'DD/MM/YYYY', format: 'YYYY-MM-DD' }
+      - { name: author, label: Autor, widget: select, options: ['Seba y Juli', 'Juli', 'Seba'], default: 'Seba y Juli' }
+      - { name: cover, label: Foto de portada, widget: image, hint: 'Horizontal, idealmente de 1600 px de ancho o más.' }
+      - { name: coverAlt, label: Descripción de la foto, widget: string, hint: 'Qué se ve en la foto, para quien no puede verla (y para Google).' }
+      - name: tags
+        label: Etiquetas
+        widget: select
+        multiple: true
+        options: [Disney, Universal, Magic Kingdom, EPCOT, Hollywood Studios, Animal Kingdom, Epic Universe, Consejos, Familias, Clima, Comida, Hoteles]
+      - { name: draft, label: Borrador (no se publica), widget: boolean, default: false }
+      - { name: body, label: Texto, widget: markdown }

@@ -1,0 +1,24 @@
+---
+import Base from '../../layouts/Base.astro';
+import PostCard from '../../components/PostCard.astro';
+import { publishedPosts, slugTag, type Post } from '../../lib';
+export async function getStaticPaths() {
+  const posts = await publishedPosts();
+  const tags = [...new Set(posts.flatMap((p) => p.data.tags))];
+  return tags.map((t) => ({ params: { tag: slugTag(t) }, props: { name: t, posts: posts.filter((p) => p.data.tags.includes(t)) } }));
+}
+const { name, posts } = Astro.props as { name: string; posts: Post[] };
+---
+<Base title={`${name} · Blog · Dos Viajeros al Infinito`} description={`Artículos sobre ${name} del blog de Dos Viajeros al Infinito.`}>
+  <div class="wrap page">
+    <a class="back" href="/">← Todos los artículos</a>
+    <h1>{name}</h1>
+    <div class="grid">{posts.map((p) => <PostCard post={p} />)}</div>
+  </div>
+</Base>
+<style>
+  .page{padding-top:48px;padding-bottom:96px;display:flex;flex-direction:column;gap:20px}
+  .back{font-size:15px;font-weight:500;text-decoration:none;color:var(--muted)}
+  h1{font-size:clamp(34px,4.6vw,52px);margin-bottom:12px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:28px}
+</style>

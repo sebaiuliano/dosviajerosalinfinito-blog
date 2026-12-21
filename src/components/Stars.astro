@@ -1,0 +1,9 @@
+---
+// Estrellas fijas (mismas posiciones en cada build) como en la landing.
+let s = 7;
+const r = () => ((s = (s * 9301 + 49297) % 233280) / 233280);
+const stars = Array.from({ length: 34 }, () => ({ x: (r() * 100).toFixed(1), y: (r() * 100).toFixed(1), rad: [0.6, 0.8, 1, 1.2, 1.6, 2][Math.floor(r() * 6)], o: (0.35 + r() * 0.6).toFixed(2) }));
+---
+<svg aria-hidden="true" width="100%" height="100%" style="position:absolute;inset:0;pointer-events:none">
+  {stars.map((st) => <circle cx={`${st.x}%`} cy={`${st.y}%`} r={st.rad} fill="#fff" opacity={st.o} />)}
+</svg>
