@@ -14,10 +14,15 @@ backend:
 
 site_url: https://dosviajerosalinfinito.com/blog/
 display_url: https://dosviajerosalinfinito.com/blog/
-logo_url: /blog/assets/logo.webp
+logo:
+  src: /blog/assets/logo.webp
 
 output:
   omit_empty_optional_fields: true
+
+# Carpeta general de medios (la pide el panel). Las fotos de los artículos no van acá: cada artículo guarda las suyas en su carpeta (ver media_folder de la colección).
+media_folder: public/media
+public_folder: /blog/media
 
 collections:
   - name: posts
