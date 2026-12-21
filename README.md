@@ -35,6 +35,20 @@ En local, el panel puede trabajar sobre la carpeta del repo sin login: en Chrome
    ✅ Hecho. El Client ID está en `wrangler.toml` (`[vars]`, es público). El secret está en Cloudflare → Workers → `dosviajerosalinfinito-blog` → Settings → Runtime variables and secrets, como `GITHUB_CLIENT_SECRET` de tipo Secret (los secretos sobreviven a cada deploy; las variables de texto que no estén en `wrangler.toml`, no).
 4. **Accesos.** Cada persona que carga artículos necesita una cuenta de GitHub con permiso de escritura en este repo (Settings → Collaborators → Add people).
 
+## Reglas de formato y SEO
+
+En el panel (`public/admin/config.yml`):
+
+- Título de 30 a 65 caracteres y resumen de 110 a 160, con contador. No deja guardar fuera de esos límites.
+- Descripción de la foto obligatoria; de 1 a 4 etiquetas.
+- Fotos: al subirlas se pasan a WebP y se achican a 2048 px como máximo (nunca se agrandan). Límite de 25 MB por archivo.
+- Cada artículo nuevo arranca con una plantilla (intro, subtítulos, «En resumen») y marcado como **borrador**.
+- El editor tiene fotos y tablas; los subtítulos van con «Encabezado 2».
+
+En el sitio, automático: índice «En este artículo» cuando hay 3 subtítulos o más, imagen para compartir de 1200 × 630, datos estructurados de artículo, sitemap, RSS y tiempo de lectura.
+
+Revisión: el artículo se guarda como borrador y se pide revisión (legibilidad, oraciones largas, estructura) antes de sacarle la marca de borrador.
+
 ## Antes de abrir el blog
 
 - Reemplazar los 3 artículos de ejemplo (dicen «Artículo de ejemplo») por artículos reales.

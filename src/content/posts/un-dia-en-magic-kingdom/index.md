@@ -1,5 +1,5 @@
 ---
-title: Cómo armamos un día en Magic Kingdom sin pasarnos el día en la fila
+title: Cómo armamos un día en Magic Kingdom sin vivir en la fila
 description: Llegar antes de la apertura, hacer primero lo que más fila junta y guardar los shows para el mediodía. Lo que nos funciona en cada visita.
 date: 2026-12-19
 author: Seba y Juli

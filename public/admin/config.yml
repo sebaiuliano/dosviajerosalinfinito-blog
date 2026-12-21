@@ -20,6 +20,19 @@ logo:
 output:
   omit_empty_optional_fields: true
 
+# Fotos: al subirlas se pasan a WebP y se achican a 2048 px como máximo (nunca se agrandan ni se deforman).
+media_libraries:
+  default:
+    config:
+      max_file_size: 25000000
+      slugify_filename: true
+      transformations:
+        raster_image:
+          format: webp
+          quality: 85
+          width: 2048
+          height: 2048
+
 # Carpeta general de medios (la pide el panel). Las fotos de los artículos no van acá: cada artículo guarda las suyas en su carpeta (ver media_folder de la colección).
 media_folder: public/media
 public_folder: /blog/media
@@ -28,6 +41,7 @@ collections:
   - name: posts
     label: Artículos
     label_singular: Artículo
+    description: 'Guía rápida: título de 30 a 65 caracteres, resumen de 110 a 160, foto horizontal de 1600 px o más, párrafos de 2 a 4 oraciones y un subtítulo cada 200 a 300 palabras. Guardá como borrador y pedí revisión antes de publicar.'
     folder: src/content/posts
     path: '{{slug}}/index'
     # Las fotos de cada artículo se guardan en su propia carpeta, al lado del texto.
@@ -38,20 +52,48 @@ collections:
     sortable_fields: [date, title]
     summary: '{{title}} · {{date | date("DD/MM/YYYY")}}{{draft | ternary(" · BORRADOR", "")}}'
     fields:
-      - { name: title, label: Título, widget: string }
+      - name: title
+        label: Título
+        widget: string
+        minlength: 30
+        maxlength: 65
+        hint: 'De 30 a 65 caracteres. Que diga de qué se trata con las palabras que alguien buscaría en Google (por ejemplo, «Magic Kingdom», «lluvia», «con chicos»).'
       - name: description
         label: Resumen
-        hint: 'Una o dos frases. Se ve en la lista, en Google y cuando se comparte por WhatsApp (máximo 180 caracteres).'
-        widget: text
-        pattern: ['^[\s\S]{1,180}$', 'Máximo 180 caracteres']
+        widget: string
+        minlength: 110
+        maxlength: 160
+        hint: 'De 110 a 160 caracteres. Es lo que se ve en Google, en la lista del blog y cuando se comparte por WhatsApp.'
       - { name: date, label: Fecha, widget: datetime, time_format: false, date_format: 'DD/MM/YYYY', format: 'YYYY-MM-DD' }
       - { name: author, label: Autor, widget: select, options: ['Seba y Juli', 'Juli', 'Seba'], default: 'Seba y Juli' }
-      - { name: cover, label: Foto de portada, widget: image, hint: 'Horizontal, idealmente de 1600 px de ancho o más.' }
-      - { name: coverAlt, label: Descripción de la foto, widget: string, hint: 'Qué se ve en la foto, para quien no puede verla (y para Google).' }
+      - { name: cover, label: Foto de portada, widget: image, hint: 'Horizontal, de 1600 px de ancho o más. Se recorta sola para Google y WhatsApp, así que dejá lo importante en el centro.' }
+      - { name: coverAlt, label: Descripción de la foto, widget: string, maxlength: 140, hint: 'Qué se ve en la foto, en una frase (por ejemplo, «Juli frente al castillo de Magic Kingdom al atardecer»). La usan Google y quienes no pueden ver la imagen.' }
       - name: tags
         label: Etiquetas
         widget: select
         multiple: true
+        min: 1
+        max: 4
+        hint: 'De 1 a 4. La primera es la que se ve en la tarjeta del artículo.'
         options: [Disney, Universal, Magic Kingdom, EPCOT, Hollywood Studios, Animal Kingdom, Epic Universe, Consejos, Familias, Clima, Comida, Hoteles]
-      - { name: draft, label: Borrador (no se publica), widget: boolean, default: false }
-      - { name: body, label: Texto, widget: markdown }
+      - { name: draft, label: Borrador (no se publica), widget: boolean, default: true, hint: 'Dejalo prendido hasta que el artículo esté revisado. Mientras esté prendido no aparece en el blog.' }
+      - name: body
+        label: Texto
+        widget: markdown
+        editor_components: [image, table]
+        hint: 'Usá «Encabezado 2» para cada subtítulo (no negrita). Las fotos dentro del texto también se optimizan solas.'
+        default: |
+          Contá en una o dos frases de qué se trata el artículo y por qué le sirve a quien lo lee.
+
+          ## Primer tema
+
+          Párrafos cortos: de 2 a 4 oraciones cada uno. Si una oración pasa de 25 palabras, partila en dos.
+
+          ## Segundo tema
+
+          Un subtítulo cada 200 o 300 palabras ayuda a leer en el celular y a Google a entender el artículo.
+
+          ## En resumen
+
+          - Lo más importante, en una línea.
+          - Lo segundo más importante.
