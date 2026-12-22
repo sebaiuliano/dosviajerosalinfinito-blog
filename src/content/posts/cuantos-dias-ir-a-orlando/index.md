@@ -9,7 +9,7 @@ tags:
   - Consejos
   - Disney
   - Universal
-draft: true
+draft: false
 ---
 
 Para un primer viaje a Disney y Universal, recomendamos 10 días en Orlando, contando el de llegada y el de vuelta. Alcanzan para los cuatro parques de Disney y los tres de Universal, con un día de descanso en el medio. Si podés estirarlo a 12, Universal se disfruta con más calma.
