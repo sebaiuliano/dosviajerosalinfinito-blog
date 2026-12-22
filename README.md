@@ -45,7 +45,7 @@ En el panel (`public/admin/config.yml`):
 - Cada artículo nuevo arranca con una plantilla (intro, subtítulos, «En resumen») y marcado como **borrador**.
 - El editor tiene fotos y tablas; los subtítulos van con «Encabezado 2».
 
-En el sitio, automático: índice «En este artículo» cuando hay 3 subtítulos o más, imagen para compartir de 1200 × 630, datos estructurados de artículo, sitemap, RSS y tiempo de lectura.
+En el sitio, automático: índice «En este artículo» cuando hay 3 subtítulos o más, imagen para compartir de 1200 × 630, datos estructurados de artículo, sitemap, RSS y tiempo de lectura. El tema claro u oscuro sigue al del sistema hasta que la persona lo cambia con el botón del encabezado; los colores son variables en `src/styles/global.css`.
 
 Revisión: el artículo se guarda como borrador y se pide revisión (legibilidad, oraciones largas, estructura) antes de sacarle la marca de borrador.
 

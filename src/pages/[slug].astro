@@ -62,15 +62,15 @@ const ld = { '@context': 'https://schema.org', '@type': 'BlogPosting', headline:
   .lead{margin:0;font-size:20px;line-height:1.55;color:var(--muted)}
   .meta{margin:0;font-size:15px;color:var(--muted)}
   .cover img{width:100%;max-height:620px;object-fit:cover;border-radius:28px}
-  .app{max-width:820px;margin-top:56px}
-  .app-in{border-radius:28px;padding:36px 36px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 32px}
+  .app{max-width:820px;margin-top:56px;margin-bottom:96px}
+  .app-in{border:1px solid var(--box-line);border-radius:28px;padding:36px 36px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 32px}
   .app-in>div{position:relative;flex:1 1 320px;display:flex;flex-direction:column;gap:10px}
   .app-in h2{font-size:28px}.app-in p{margin:0;color:#c9d4dd}
   .app-in .cta{position:relative}
-  .more{padding-top:80px;padding-bottom:96px;display:flex;flex-direction:column;gap:24px}
+  .more{padding-bottom:96px;display:flex;flex-direction:column;gap:24px}
   .more>h2{font-size:30px}
   .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:28px}
-  .toc{max-width:772px;margin:40px auto 0;padding:22px 26px;border-radius:20px;background:#fff;box-shadow:0 1px 0 var(--line)}
+  .toc{max-width:772px;margin:40px auto 0;padding:22px 26px;border-radius:20px;background:var(--card);box-shadow:0 1px 0 var(--line)}
   .toc p{margin:0 0 8px;font-weight:600;font-size:15px;color:var(--muted)}
   .toc ol{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:6px;font-size:17px}
   .toc a{text-decoration:none}.toc a:hover{text-decoration:underline}
@@ -81,12 +81,12 @@ const ld = { '@context': 'https://schema.org', '@type': 'BlogPosting', headline:
   .prose :global(p){margin:0 0 20px}
   .prose :global(ul),.prose :global(ol){margin:0 0 22px;padding-left:24px}
   .prose :global(li){margin:6px 0}
-  .prose :global(li::marker){color:#c46b1d}
+  .prose :global(li::marker){color:var(--marker)}
   .prose :global(img){border-radius:20px;margin:32px 0 8px;width:100%}
-  .prose :global(blockquote){margin:32px 0;padding:22px 26px;border-radius:20px;background:#fff4e8;color:#4a2a10}
+  .prose :global(blockquote){margin:32px 0;padding:22px 26px;border-radius:20px;background:var(--note);color:var(--note-ink)}
   .prose :global(blockquote p:last-child){margin:0}
   .prose :global(table){width:100%;border-collapse:collapse;margin:28px 0;font-size:16px;display:block;overflow-x:auto}
   .prose :global(th),.prose :global(td){text-align:left;padding:12px 14px;border-bottom:1px solid var(--line)}
-  .prose :global(th){font-weight:600;background:#efebe3}
+  .prose :global(th){font-weight:600;background:var(--th)}
   .prose :global(hr){border:0;border-top:1px solid var(--line);margin:40px 0}
 </style>

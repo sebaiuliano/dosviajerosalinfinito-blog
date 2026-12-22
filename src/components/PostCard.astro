@@ -15,15 +15,14 @@ const d = post.data;
   </div>
 </a>
 <style>
-  .card{display:flex;flex-direction:column;background:var(--card);border-radius:24px;overflow:hidden;color:var(--ink);text-decoration:none;box-shadow:0 1px 0 var(--line),0 12px 32px rgba(21,32,43,.06);transition:transform .25s,box-shadow .25s}
-  .card:hover{color:var(--ink);transform:translateY(-4px);box-shadow:0 1px 0 var(--line),0 20px 44px rgba(21,32,43,.12)}
+  .card{display:flex;flex-direction:column;background:var(--card);border-radius:24px;overflow:hidden;color:var(--ink);text-decoration:none;box-shadow:0 1px 0 var(--line),0 12px 32px var(--shadow);transition:transform .25s,box-shadow .25s}
+  .card:hover{color:var(--ink);transform:translateY(-4px);box-shadow:0 1px 0 var(--line),0 20px 44px var(--shadow-hover)}
   .card img{width:100%;aspect-ratio:16/10;object-fit:cover}
   .txt{display:flex;flex-direction:column;gap:10px;padding:22px 24px 26px}
-  .tag{align-self:flex-start;font-size:13px;font-weight:600;color:#8a3d08;background:#fff4e8;padding:4px 10px;border-radius:999px}
+  .tag{align-self:flex-start;font-size:13px;font-weight:600;color:var(--tag-ink);background:var(--note);padding:4px 10px;border-radius:999px}
   h2{font-size:22px}
   p{margin:0;color:var(--muted);font-size:16px;line-height:1.55}
   .meta{font-size:14px;color:var(--muted)}
-  .featured{background:#fff}
   @media (min-width:900px){
     .featured{flex-direction:row}
     .featured img{flex:0 0 56%;width:56%;aspect-ratio:auto;min-height:420px;max-height:520px}
