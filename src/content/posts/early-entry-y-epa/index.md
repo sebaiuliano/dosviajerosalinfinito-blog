@@ -9,7 +9,7 @@ tags:
   - Consejos
   - Disney
   - Universal
-draft: true
+draft: false
 ---
 
 Si te hospedás en un hotel de Disney o de Universal, podés entrar a los parques antes que el resto. En Disney, este beneficio se llama **Early Entry**. En Universal se llama Early Park Admission y se lo conoce como **EPA**.
