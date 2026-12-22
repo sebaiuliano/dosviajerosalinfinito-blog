@@ -9,7 +9,7 @@ tags:
   - Disney
   - Universal
   - Consejos
-draft: true
+draft: false
 ---
 
 El ticket básico, tanto en Disney como en Universal, te permite visitar un parque por día. Si querés moverte entre los parques en el mismo día, necesitás un ticket más completo. En Disney se llama **Park Hopper** y en Universal, **Park-to-Park**.
