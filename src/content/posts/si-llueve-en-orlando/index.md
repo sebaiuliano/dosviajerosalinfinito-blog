@@ -8,6 +8,7 @@ coverAlt: Ilustración de un planeta con anillo sobre un cielo estrellado
 tags:
   - Clima
   - Consejos
+draft: true
 ---
 
 > **Artículo de ejemplo** para ver cómo queda el diseño. Lo reemplazamos por uno real antes de publicar el blog.

@@ -9,7 +9,6 @@ tags:
   - Consejos
   - Disney
   - Universal
-  - Epic Universe
 draft: true
 ---
 
@@ -46,7 +45,7 @@ Además, si te alojás en un hotel de Disney, podés entrar a cualquiera de los 
 
 Un día de parque es largo: muchas horas de pie, calor buena parte del año y mucha caminata. Hacer cuatro seguidos es agotador, sobre todo con chicos.
 
-Por eso, el día 4 va sin parque. Podés usarlo para dormir hasta tarde, disfrutar la pileta del hotel o hacer las compras. También te da margen: si un día de parque se complica, tenés dónde acomodarlo.
+Por eso, el día 4 va sin parque. Podés usarlo para dormir hasta tarde, disfrutar la pileta del hotel o ir de compras. También te da margen: si un día de parque se complica, tenés dónde acomodarlo.
 
 ## Universal: dos días como mínimo, tres para ir tranquilo
 
@@ -59,7 +58,7 @@ Son tres parques en dos días, así que uno de los días lleva dos:
 - **Un día para Epic Universe.** Está separado de los otros dos y merece el día entero.
 - **Un día para Universal Studios Florida e Islands of Adventure.** Están uno al lado del otro, y se puede ir y volver entre ellos.
 
-Para ese segundo día necesitás una entrada **Park-to-Park**, que permite visitar más de un parque en el mismo día. Con esa entrada también podés viajar en el Hogwarts Express, el tren de Harry Potter que une los dos parques.
+Para ese segundo día necesitás un ticket **Park-to-Park**, que te permite moverte entre los parques en el mismo día. Con ese ticket también podés viajar en el Hogwarts Express, el tren de Harry Potter que une los dos parques.
 
 ![Seba y Juli frente a la locomotora del Hogwarts Express, en Islands of Adventure](./hogwarts-express.webp)
 
@@ -69,7 +68,7 @@ Se puede hacer, pero es un día intenso y hay que elegir prioridades.
 
 Con tres días no hace falta asignar un parque a cada uno. Epic Universe se lleva un día completo, y los otros dos se reparten entre Universal Studios Florida e Islands of Adventure.
 
-Universal Studios Florida se recorre bien en menos de un día. Por eso, lo que más conviene es aprovechar el tiempo que sobra para volver a Islands of Adventure. También acá te recomendamos la entrada Park-to-Park, para pasar de uno a otro cuando quieras.
+Universal Studios Florida se recorre bien en menos de un día. Por eso, lo que más conviene es aprovechar el tiempo que sobra para volver a Islands of Adventure. También acá te recomendamos el ticket Park-to-Park, para moverte entre los parques cuando quieras.
 
 Y acá va una confesión: somos fanáticos de Hagrid's Magical Creatures Motorbike Adventure, la montaña rusa de Hagrid en Islands of Adventure. Si nos das un día más en Universal, ya sabés dónde encontrarnos.
 
@@ -83,7 +82,7 @@ Para sumar el tercer día, el plan sigue así:
 | 11 | Tercer día en Universal |
 | 12 | Vuelta |
 
-> **Tip:** antes de comprar dos días, fijate cuánto sale la entrada de tres. A veces aparecen promociones que suman días gratis a partir de tres días. No están siempre, así que revisá las fechas y las condiciones.
+> **Tip:** antes de comprar dos días, fijate cuánto sale el ticket de tres. A veces aparecen promociones que suman días gratis a partir de tres días. No están siempre, así que revisá las fechas y las condiciones.
 
 ## ¿Y los parques acuáticos?
 
@@ -97,7 +96,7 @@ En este plan te hospedás primero en Disney y después en Universal. Así, en ca
 
 - **El transporte a los parques.** Los hoteles de Disney y los de Universal tienen transporte incluido a sus parques. Vas y volvés sin manejar ni pagar estacionamiento, algo que se agradece mucho al final de un día largo.
 - **La cercanía.** Si a la tarde necesitan un descanso, es más fácil volver un rato al hotel.
-- **La entrada anticipada.** En Disney son 30 minutos todos los días. En Universal, hasta una hora en los parques habilitados ese día.
+- **La entrada anticipada.** En Disney son 30 minutos todos los días. En Universal suele ser una hora, en los parques habilitados ese día.
 
 La desventaja es que parte del día 7 se dedica a las valijas y al traslado. Por eso va sin parque. Si preferís quedarte en un solo hotel, ese día se libera: podés usarlo para descansar o para sumar el tercer día en Universal.
 
@@ -114,4 +113,4 @@ La excepción es si ya conocés los parques. Ahí sabés qué querés repetir y 
 - **10 días** alcanzan para los siete parques, con un descanso en el medio.
 - **12 días** te dan un tercer día en Universal y otro descanso.
 - En **Disney**, un parque por día.
-- En **Universal**, dos días como mínimo, con entrada Park-to-Park. Con tres, te queda tiempo para repetir Islands of Adventure.
+- En **Universal**, dos días como mínimo, con ticket Park-to-Park. Con tres, te queda tiempo para repetir Islands of Adventure.

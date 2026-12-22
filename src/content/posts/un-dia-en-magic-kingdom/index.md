@@ -9,6 +9,7 @@ tags:
   - Disney
   - Magic Kingdom
   - Consejos
+draft: true
 ---
 
 > **Artículo de ejemplo** para ver cómo queda el diseño. Lo reemplazamos por uno real antes de publicar el blog.
