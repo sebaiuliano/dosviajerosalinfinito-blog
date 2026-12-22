@@ -16,8 +16,6 @@ El ticket básico, tanto en Disney como en Universal, te permite visitar un parq
 
 La idea es la misma, pero nuestra recomendación cambia mucho de un lugar al otro. En un primer viaje, en Disney casi nunca hace falta. En Universal, casi siempre lo recomendamos.
 
-![En Disney, un parque por día en el primer viaje y Park Hopper si ya conocés los parques. En Universal, Park-to-Park casi siempre](./cuando-conviene.webp)
-
 ## Park Hopper: cómo funciona en Disney
 
 Con Park Hopper podés moverte libremente entre los cuatro parques de Disney en el mismo día. Hoy se puede hacer a cualquier hora. Durante un tiempo hubo que esperar hasta la tarde, y todavía vas a encontrar guías que lo dicen.
@@ -25,7 +23,7 @@ Con Park Hopper podés moverte libremente entre los cuatro parques de Disney en 
 Hay dos cosas para tener en cuenta:
 
 - **Se paga por todos los días del ticket.** Aunque lo uses uno solo, la diferencia se calcula sobre el ticket completo.
-- **El traslado lleva tiempo.** Los parques de Disney están lejos entre sí. En cada cambio, entre salir, viajar y volver a entrar, se va una parte del día.
+- **El traslado lleva tiempo.** Los parques de Disney no están uno al lado del otro. En cada cambio, entre salir, viajar y volver a entrar, se va una parte del día.
 
 ### Por qué no lo recomendamos en un primer viaje
 
