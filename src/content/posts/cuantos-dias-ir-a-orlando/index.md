@@ -97,7 +97,7 @@ En este plan te hospedás primero en Disney y después en Universal. Así, en ca
 
 - **El transporte a los parques.** Los hoteles de Disney y los de Universal tienen transporte incluido a sus parques. Vas y volvés sin manejar ni pagar estacionamiento, algo que se agradece mucho al final de un día largo.
 - **La cercanía.** Si a la tarde necesitan un descanso, es más fácil volver un rato al hotel.
-- **La entrada anticipada.** En Disney son 30 minutos todos los días. En Universal suele ser una hora, en los parques habilitados ese día.
+- **La entrada anticipada.** En Disney son 30 minutos todos los días. En Universal suele ser una hora, en los parques habilitados ese día. En [Early Entry y EPA](/blog/early-entry-y-epa/) te contamos cómo aprovecharla.
 
 La desventaja es que parte del día 7 se dedica a las valijas y al traslado. Por eso va sin parque. Si preferís quedarte en un solo hotel, ese día se libera: podés usarlo para descansar o para sumar el tercer día en Universal.
 
