@@ -18,8 +18,9 @@ Son días en Orlando: el tiempo de vuelo desde Argentina va aparte.
 
 ## El plan de 10 días
 
+
 | Día | Qué hacer |
-|-----|-----------|
+| --- | --- |
 | 1 | Llegada y check-in en el hotel de Disney |
 | 2 | Primer parque de Disney |
 | 3 | Segundo parque de Disney |
@@ -77,7 +78,7 @@ Y acá va una confesión: somos fanáticos de Hagrid's Magical Creatures Motorbi
 Para sumar el tercer día, el plan sigue así:
 
 | Día | Qué hacer |
-|-----|-----------|
+| --- | --- |
 | 10 | Descanso |
 | 11 | Tercer día en Universal |
 | 12 | Vuelta |
