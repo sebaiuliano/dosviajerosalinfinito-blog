@@ -59,7 +59,7 @@ Son tres parques en dos días, así que uno de los días lleva dos:
 - **Un día para Epic Universe.** Está separado de los otros dos y merece el día entero.
 - **Un día para Universal Studios Florida e Islands of Adventure.** Están uno al lado del otro, y se puede ir y volver entre ellos.
 
-Para ese segundo día necesitás un ticket **Park-to-Park**, que te permite moverte entre los parques en el mismo día. Con ese ticket también podés viajar en el Hogwarts Express, el tren de Harry Potter que une los dos parques.
+Para ese segundo día necesitás un ticket [**Park-to-Park**](/blog/park-hopper-y-park-to-park/), que te permite moverte entre los parques en el mismo día. Con ese ticket también podés viajar en el Hogwarts Express, el tren de Harry Potter que une los dos parques.
 
 ![Seba y Juli frente a la locomotora del Hogwarts Express, en Islands of Adventure](./hogwarts-express.webp)
 
