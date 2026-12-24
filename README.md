@@ -8,7 +8,7 @@ Blog de **Dos viajeros al infinito**. Sitio estático hecho con [Astro](https://
 - `src/content.config.ts`: los campos de un artículo (título, resumen, fecha, autor, portada, etiquetas, borrador).
 - `src/pages/`: lista (`index.astro`), artículo (`[slug].astro`), etiquetas, RSS (`rss.xml`), `ultimos.json` (los 3 últimos, para la landing) y 404.
 - `public/admin/`: el panel de carga (`config.yml` define los campos en español).
-- `worker/`: el Worker. Sirve `dist/` y atiende el login del panel en `/blog/cms-auth/` con una copia sin cambios de [sveltia-cms-auth](https://github.com/sveltia/sveltia-cms-auth).
+- `worker/`: el Worker. Sirve `dist/`, redirige `www` al dominio principal (301) y atiende el login del panel en `/blog/cms-auth/` con una copia sin cambios de [sveltia-cms-auth](https://github.com/sveltia/sveltia-cms-auth).
 - `astro.config.mjs`: `base: '/blog'` y salida en `dist/blog/`. Los links internos se arman con `url()` / `postUrl()` de `src/lib.ts`.
 - Las fotos se optimizan solas al publicar (WebP en varios tamaños).
 

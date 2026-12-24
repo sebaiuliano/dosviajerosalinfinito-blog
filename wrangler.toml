@@ -17,8 +17,9 @@ command = "npm run build"
 directory = "./dist"
 binding = "ASSETS"
 not_found_handling = "404-page"
-# Solo el login del panel ejecuta el Worker; el resto se sirve directo (gratis e ilimitado).
-run_worker_first = ["/blog/cms-auth/*"]
+# Las páginas y el login del panel pasan por el Worker para que www redirija al dominio principal;
+# las fotos, estilos y scripts se sirven directo (gratis e ilimitado).
+run_worker_first = ["/*", "!/blog/_astro/*", "!/blog/assets/*", "!/blog/media/*"]
 
 [vars]
 # Desde dónde se puede usar el login del panel.
