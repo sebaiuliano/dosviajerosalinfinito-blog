@@ -27,3 +27,8 @@ ALLOWED_DOMAINS = "dosviajerosalinfinito.com, www.dosviajerosalinfinito.com, loc
 # Client ID de la OAuth App de GitHub «Blog Dos Viajeros al Infinito». Es público (viaja en el link de login).
 GITHUB_CLIENT_ID = "Ov23lipw2SeABmD2EfF4"
 # GITHUB_CLIENT_SECRET va como secreto en Cloudflare (Settings → Runtime variables and secrets), nunca acá.
+
+# Previews de cada PR: Cloudflare arma el blog con los cambios de la rama, para detectar errores antes de publicar.
+# No heredan nada de producción. A propósito no tienen GITHUB_CLIENT_ID ni el secreto: el login del panel solo funciona en el sitio real.
+[previews.vars]
+ALLOWED_DOMAINS = "localhost"
