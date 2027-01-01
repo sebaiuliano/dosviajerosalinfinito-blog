@@ -39,7 +39,7 @@ En uno de nuestros viajes fuimos a la fiesta de Navidad de Magic Kingdom, que ti
 
 Ese es el mejor uso del Park Hopper: cuando tenés un motivo concreto para cambiar de parque.
 
-> **Tip:** no hace falta decidirlo antes de viajar. En general, el ticket se puede pasar a Park Hopper más adelante, incluso durante el viaje. Si estás armando tu viaje y no sabés qué ticket te conviene, [escribinos](https://dosviajerosalinfinito.com/#contacto) y te ayudamos.
+> **Tip:** no hace falta decidirlo antes de viajar. En general, el ticket se puede pasar a Park Hopper más adelante, incluso durante el viaje. Si estás armando tu viaje y no sabés qué ticket te conviene, [escribinos](https://dosviajerosalinfinito.com/#consulta) y te ayudamos.
 
 ### Qué parques combinar
 

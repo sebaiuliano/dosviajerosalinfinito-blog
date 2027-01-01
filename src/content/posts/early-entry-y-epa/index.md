@@ -26,7 +26,7 @@ Es una de las mejores ventajas de quedarse en esos hoteles, porque a la mañana 
 
 En los dos casos necesitás tener el ticket del parque para ese día. Y hay algo importante: **no abren todas las atracciones**, solo algunas. Por eso conviene revisar en la app oficial cuáles están disponibles antes de elegir por dónde empezar.
 
-> **Ojo con los hoteles asociados a Universal:** reservar solo la habitación no te da EPA. Si estás mirando uno y no sabés si lo incluye, [escribinos](https://dosviajerosalinfinito.com/#contacto) y lo vemos juntos.
+> **Ojo con los hoteles asociados a Universal:** reservar solo la habitación no te da EPA. Si estás mirando uno y no sabés si lo incluye, [escribinos](https://dosviajerosalinfinito.com/#consulta) y lo vemos juntos.
 
 ## A qué hora llegar
 
