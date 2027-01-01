@@ -8,7 +8,6 @@ coverAlt: Juli y Seba frente a la figura gigante de Buzz Lightyear, en Hollywood
 tags:
   - Disney
   - Consejos
-  - Hollywood Studios
 draft: false
 publishAt: 2027-01-03T11:00:00-03:00
 ---
@@ -31,7 +30,7 @@ Los tres se compran por persona y por día, en la app oficial, My Disney Experie
 
 Con Multi Pass elegís tres atracciones del mismo parque antes de ir. Para cada una, la app te da una ventana de una hora para llegar.
 
-Lo que confunde son los **tiers**, los dos grupos en los que Disney divide las atracciones. El Tier 1 reúne las más pedidas y el Tier 2, el resto. De tus tres reservas, **solo una puede ser del Tier 1**.
+Lo que confunde son los **tiers**, los dos grupos en los que Disney divide las atracciones. El Tier 1 reúne las más pedidas y el Tier 2, el resto. De tus tres reservas iniciales, **solo una puede ser del Tier 1**.
 
 Estas son las del Tier 1, a enero de 2027:
 
@@ -53,6 +52,27 @@ Después seguís igual: usás una, sumás otra. Cada atracción se puede usar un
 ![Ejemplo de Multi Pass en Hollywood Studios: antes de ir reservás Slinky Dog Dash, Tower of Terror y Toy Story Mania!; en el parque usás la primera y sumás otra de cualquier tier](./ejemplo-multi-pass.webp)
 
 > **Tip:** poné tu primera reserva temprano. Cuanto antes la uses, antes podés empezar a sumar otras.
+
+### Si está agotada, puede volver a abrirse
+
+Que una atracción figure agotada a la mañana no quiere decir que lo esté todo el día. Disney suele abrir más lugares durante la jornada, y en varias atracciones pasa casi siempre a la misma hora. En inglés vas a ver estas aperturas como *drops*.
+
+Estas son las más útiles, en hora de Orlando:
+
+| Atracción | Cuándo suele abrir |
+| --- | --- |
+| Slinky Dog Dash, Tower of Terror y Toy Story Mania! | 13:17 y 15:47 |
+| Millennium Falcon: Smugglers Run | 10:47 y 15:47 |
+| Test Track | 8:47, 12:47, 14:47 y 17:47 |
+| Tiana's Bayou Adventure | 9:47, 11:47, 13:47, 14:17, 15:47 y 17:47 |
+
+Disney no publica estos horarios. Salen de los registros de [TouringPlans](https://touringplans.com/walt-disney-world/lightning-lane) y [Thrill Data](https://www.thrill-data.com/lightning-lane-popup) a enero de 2027, y pueden cambiar o no darse algún día.
+
+Para aprovecharlos:
+
+- **Tené una reserva disponible.** Si ya usaste una y todavía no la reemplazaste, podés tomar el lugar apenas aparezca.
+- **Entrá a la app un minuto antes** y actualizá la pantalla. Los lugares más pedidos suelen durar pocos minutos.
+- **Tomalo como una segunda oportunidad.** Si una atracción es imprescindible para vos, no dependas solo de esto.
 
 ## Single Pass: para una atracción puntual
 
@@ -82,7 +102,7 @@ La compra abre a las 7:00 de Orlando, con distinta anticipación según dónde t
 
 Ahora, la parte que muchas guías no cuentan: **Disney aclara que la compra anticipada es para quienes ya están en Estados Unidos**. Desde Argentina, la app puede no dejarte avanzar. Hay quienes lo logran sacándole a la app el permiso de ubicación, pero no está garantizado. No armes tu viaje contando con eso.
 
-¿Qué hacer entonces? Dejá decidido qué querés reservar y compralo apenas llegues. Si tu primer parque es al día siguiente, como en nuestro [plan de 10 días](/blog/cuantos-dias-ir-a-orlando/), todavía tenés margen para elegir. Las más pedidas pueden estar agotadas para ese primer día, pero vas a tener mejores opciones para los siguientes.
+¿Qué hacer entonces? Dejá decidido qué querés reservar y compralo apenas llegues. Si tu primer parque es al día siguiente, como en nuestro [plan de 10 días](/blog/cuantos-dias-ir-a-orlando/), todavía tenés margen para elegir. Las más pedidas pueden estar agotadas para ese primer día. Ahí te sirven las aperturas durante el día, y para los siguientes vas a tener mejores opciones.
 
 ## En qué parques vale la pena
 
@@ -119,7 +139,8 @@ Así resolvés las dos más buscadas del parque sin pagar un Single Pass. En [Ea
 ## En resumen
 
 - **Multi Pass** es el que más conviene en general, sobre todo en **Hollywood Studios**.
-- De tus tres reservas, **una sola** puede ser del Tier 1. Cuando usás la primera, ese límite desaparece.
+- De tus tres reservas iniciales, **una sola** puede ser del Tier 1. Cuando usás la primera, ese límite desaparece.
+- Si algo figura agotado, **volvé a mirar durante el día**: suelen abrirse más lugares.
 - **Single Pass** sirve para evitar una fila puntual, como la de Flight of Passage.
 - **Premier Pass** es cómodo, pero caro. En un primer viaje casi nunca hace falta.
 - Si viajás desde Argentina, contá con **comprarlo al llegar**.
