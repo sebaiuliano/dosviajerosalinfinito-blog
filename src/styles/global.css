@@ -5,7 +5,11 @@
 html{scroll-padding-top:80px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 a{color:var(--link)}a:hover{color:var(--link-hover)}
-h1,h2,h3{font-family:'Space Grotesk',sans-serif;font-weight:700;letter-spacing:-.02em;line-height:1.1;margin:0}
+/* DM Serif Display: títulos de página y de artículo (h1 y .titulo). Bricolage Grotesque: subtítulos. Inter: texto.
+   text-wrap evita que quede una palabra sola en la última línea. */
+h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;font-weight:700;letter-spacing:-.02em;line-height:1.1;margin:0;text-wrap:balance}
+h1,.titulo{font-family:'DM Serif Display',Georgia,serif;font-weight:400;letter-spacing:-.005em}
+p{text-wrap:pretty}
 img{max-width:100%;height:auto;display:block}
 .wrap{max-width:1200px;margin:0 auto;padding:0 24px}
 .cta{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:#1a0f05;text-decoration:none;font-weight:600;padding:11px 20px;border-radius:999px;box-shadow:0 0 24px rgba(246,163,92,.35);white-space:nowrap}
