@@ -61,7 +61,11 @@ La idea es empezar por una atracción que después va a tener mucha fila. Elegí
 - **Epic Universe:** Mine-Cart Madness, en Super Nintendo World. Harry Potter and the Battle at the Ministry también es buena opción, pero las de Nintendo se suelen llenar más después.
 - **Universal Studios Florida:** es donde menos cambia. No hay una prioridad clara y depende del recorrido que quieras hacer.
 
+En Instagram mostramos [cómo es una mañana con EPA en Islands of Adventure](https://www.instagram.com/reel/DgLaUo9C6JY/), desde el hotel hasta la fila de Hagrid.
+
 Si viajás con chicos, revisá antes la altura mínima de cada atracción. Con los más chiquitos, en Magic Kingdom podés empezar por Peter Pan's Flight, que también abre en Early Entry.
+
+Y si querés saber qué hacer con las filas del resto del día, mirá [cómo funciona Lightning Lane](/blog/lightning-lane-disney/).
 
 ## Tené un plan B
 
