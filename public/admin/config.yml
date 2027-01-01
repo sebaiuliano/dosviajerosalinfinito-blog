@@ -76,6 +76,7 @@ collections:
         max: 4
         hint: 'De 1 a 4. La primera es la que se ve en la tarjeta del artículo.'
         options: [Disney, Universal, Magic Kingdom, EPCOT, Hollywood Studios, Animal Kingdom, Epic Universe, Consejos, Familias, Clima, Comida, Hoteles]
+      - { name: publishAt, label: Programar publicación, widget: datetime, required: false, date_format: 'DD/MM/YYYY', time_format: 'HH:mm', format: 'YYYY-MM-DDTHH:mm:ssZ', hint: 'Opcional. Con una fecha y hora futuras, el artículo se publica solo en ese momento (puede tardar unos minutos). Sacale también la marca de borrador. Vacío: se publica al guardar.' }
       - { name: draft, label: Borrador (no se publica), widget: boolean, default: true, hint: 'Dejalo prendido hasta que el artículo esté revisado. Mientras esté prendido no aparece en el blog.' }
       - name: body
         label: Texto

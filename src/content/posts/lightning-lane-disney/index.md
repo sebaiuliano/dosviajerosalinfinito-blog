@@ -10,6 +10,7 @@ tags:
   - Consejos
   - Hollywood Studios
 draft: false
+publishAt: 2027-01-03T11:00:00-03:00
 ---
 
 Lightning Lane es la fila rápida de Disney. Se paga aparte del ticket y te permite entrar a una atracción por una fila más corta que la común.

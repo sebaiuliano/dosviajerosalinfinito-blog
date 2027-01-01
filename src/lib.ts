@@ -3,8 +3,16 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 export type Post = CollectionEntry<'posts'>;
 
 export async function publishedPosts(): Promise<Post[]> {
-  const all = await getCollection('posts', ({ data }) => import.meta.env.DEV || !data.draft);
+  const now = Date.now();
+  const all = await getCollection('posts', ({ data }) => import.meta.env.DEV || (!data.draft && (data.publishAt?.getTime() ?? 0) <= now));
   return all.sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
+}
+
+// Horarios de los artículos programados que este build dejó afuera. El Worker los lee para saber cuándo volver a publicar.
+export async function scheduledTimes(): Promise<string[]> {
+  const now = Date.now();
+  const pending = await getCollection('posts', ({ data }) => !data.draft && (data.publishAt?.getTime() ?? 0) > now);
+  return pending.map((p) => p.data.publishAt!.toISOString()).sort();
 }
 
 const fmt = new Intl.DateTimeFormat('es-AR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
