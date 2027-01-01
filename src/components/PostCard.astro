@@ -9,7 +9,7 @@ const d = post.data;
   <Image src={d.cover} alt={d.coverAlt} widths={featured ? [640, 960, 1280] : [400, 640, 800]} sizes={featured ? '(min-width: 900px) 640px, 100vw' : '(min-width: 900px) 380px, 100vw'} loading={featured ? 'eager' : 'lazy'} />
   <div class="txt">
     {d.tags[0] && <span class="tag">{d.tags[0]}</span>}
-    <h2>{d.title}</h2>
+    <h2 class="titulo">{d.title}</h2>
     <p>{d.description}</p>
     <span class="meta">{d.author} · {formatDate(d.date)} · {readingMinutes(post.body)} min de lectura</span>
   </div>
@@ -20,7 +20,7 @@ const d = post.data;
   .card img{width:100%;aspect-ratio:16/10;object-fit:cover}
   .txt{display:flex;flex-direction:column;gap:10px;padding:22px 24px 26px}
   .tag{align-self:flex-start;font-size:13px;font-weight:600;color:var(--tag-ink);background:var(--note);padding:4px 10px;border-radius:999px}
-  h2{font-size:22px}
+  h2{font-size:24px}
   p{margin:0;color:var(--muted);font-size:16px;line-height:1.55}
   .meta{font-size:14px;color:var(--muted)}
   @media (min-width:900px){
