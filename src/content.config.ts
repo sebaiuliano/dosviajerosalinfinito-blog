@@ -14,6 +14,7 @@ const posts = defineCollection({
       coverAlt: z.string(),
       tags: z.array(z.string()).default([]),
       draft: z.boolean().default(false),
+      publishAt: z.coerce.date().optional(), // programado: hasta ese momento no aparece en el sitio (ver src/lib.ts)
     }),
 });
 

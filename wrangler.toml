@@ -9,6 +9,10 @@ routes = [
   { pattern = "www.dosviajerosalinfinito.com/blog*", zone_name = "dosviajerosalinfinito.com" },
 ]
 
+# Artículos programados (campo publishAt): cada 5 minutos el Worker mira si llegó la hora de alguno.
+[triggers]
+crons = ["*/5 * * * *"]
+
 [build]
 command = "npm run build"
 
@@ -27,6 +31,7 @@ ALLOWED_DOMAINS = "dosviajerosalinfinito.com, www.dosviajerosalinfinito.com, loc
 # Client ID de la OAuth App de GitHub «Blog Dos Viajeros al Infinito». Es público (viaja en el link de login).
 GITHUB_CLIENT_ID = "Ov23lipw2SeABmD2EfF4"
 # GITHUB_CLIENT_SECRET va como secreto en Cloudflare (Settings → Runtime variables and secrets), nunca acá.
+# DEPLOY_HOOK_URL (el deploy hook de la rama main, para publicar los programados) también va como secreto.
 
 # Previews de cada PR: Cloudflare arma el blog con los cambios de la rama, para detectar errores antes de publicar.
 # No heredan nada de producción. A propósito no tienen GITHUB_CLIENT_ID ni el secreto: el login del panel solo funciona en el sitio real.

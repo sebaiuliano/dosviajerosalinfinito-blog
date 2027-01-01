@@ -60,6 +60,8 @@ El tren une Hogsmeade, en Islands of Adventure, con la estación King's Cross, e
 
 En King's Cross hay un detalle que nos encanta: la plataforma 9 ¾. Quien viene atrás en la fila te ve desaparecer a través de la pared. Si van en grupo, dejen un poco de distancia y túrnense para mirar.
 
+Podés ver un poco del viaje en [este reel de Instagram](https://www.instagram.com/reel/DheajbAinxE/).
+
 ### ¿Y Epic Universe?
 
 Epic Universe está separado de los otros dos parques y merece un día entero. No todos los tickets Park-to-Park permiten ir y volver de Epic Universe en el mismo día. Si eso te importa, revisalo antes de comprar.

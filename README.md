@@ -49,6 +49,14 @@ En el sitio, automático: índice «En este artículo» cuando hay 3 subtítulos
 
 Revisión: el artículo se guarda como borrador y se pide revisión (legibilidad, oraciones largas, estructura) antes de sacarle la marca de borrador.
 
+## Programar un artículo
+
+Con **Programar publicación** (`publishAt`) en una fecha futura y sin la marca de borrador, el artículo queda cargado pero no aparece en el sitio. Cada build publica en `/blog/programados.json` los horarios pendientes; el Worker los mira cada 5 minutos y, cuando llega la hora, llama al deploy hook para volver a armar el sitio. Si el build falla, reintenta durante una hora.
+
+Mientras tanto, los párrafos de otros artículos que enlazan al programado no se muestran. El texto igual se puede ver en GitHub, porque el repo es público.
+
+Necesita un secreto en Cloudflare: Workers → `dosviajerosalinfinito-blog` → Settings → Builds → Deploy Hooks (rama `main`), y esa URL en Settings → Runtime variables and secrets como `DEPLOY_HOOK_URL`, de tipo Secret.
+
 ## Antes de abrir el blog
 
 - Reemplazar los 3 artículos de ejemplo (dicen «Artículo de ejemplo») por artículos reales.

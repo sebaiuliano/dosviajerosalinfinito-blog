@@ -34,6 +34,8 @@ Son días en Orlando: el tiempo de vuelo desde Argentina va aparte.
 
 Tomalo como base, no como receta: lo podés adaptar a tus fechas y a tu grupo.
 
+¿Querés tenerlo a mano? Guardate [este plan en Instagram](https://www.instagram.com/p/Dhlrt0kD50M/).
+
 ## Disney: un parque por día
 
 Disney tiene cuatro parques en Orlando: Magic Kingdom, EPCOT, Hollywood Studios y Animal Kingdom. En un primer viaje, dale un día a cada uno. Así tenés tiempo para las atracciones, los shows y una comida sin mirar el reloj.
