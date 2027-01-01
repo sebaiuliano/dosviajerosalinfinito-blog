@@ -66,7 +66,7 @@ Estas son las más útiles, en hora de Orlando:
 | Test Track | 8:47, 12:47, 14:47 y 17:47 |
 | Tiana's Bayou Adventure | 9:47, 11:47, 13:47, 14:17, 15:47 y 17:47 |
 
-Disney no publica estos horarios. Salen de los registros de [TouringPlans](https://touringplans.com/walt-disney-world/lightning-lane) y [Thrill Data](https://www.thrill-data.com/lightning-lane-popup) a enero de 2027, y pueden cambiar o no darse algún día.
+Disney no publica estos horarios. Son los que se vienen repitiendo a enero de 2027, y pueden cambiar o no darse algún día.
 
 Para aprovecharlos:
 
