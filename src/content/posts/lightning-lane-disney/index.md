@@ -145,4 +145,4 @@ Así resolvés las dos más buscadas del parque sin pagar un Single Pass. En [Ea
 - **Premier Pass** es cómodo, pero caro. En un primer viaje casi nunca hace falta.
 - Si viajás desde Argentina, contá con **comprarlo al llegar**.
 
-¿No sabés qué pase te conviene para tus fechas? [Escribinos](https://dosviajerosalinfinito.com/#contacto) y lo vemos juntos.
+¿No sabés qué pase te conviene para tus fechas? [Escribinos](https://dosviajerosalinfinito.com/#consulta) y lo vemos juntos.
